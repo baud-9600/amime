@@ -1,5 +1,7 @@
 # Privacy
 
+Last updated 29 December 2026.
+
 Mesh cannot reach the internet. Not "does not" — cannot: it holds no internet permission, so
 Android refuses it a socket.
 
@@ -144,3 +146,13 @@ Similar laws elsewhere, such as the CCPA in California, give you the right to kn
 
 Since Mesh keeps what it stores only on your phone, you can exercise most of these rights yourself: delete a conversation's messages, remove a channel from your radio or stop using a fixed position in the app, clear the app's data in Android's settings, or uninstall the app, which deletes all of it. For anything you cannot do yourself, write to the address above.
 <!-- /shared-about privacy section -->
+
+<!-- shared-about legal section -->
+## Legal basis (EU / EEA and UK)
+
+The app gives the developer no personal data, so the developer needs no legal basis for it under the GDPR. What the app does on this phone, it does for you and for your own use.
+
+## How long data is kept
+
+What the app keeps on this phone stays until you delete it, clear the app's data in Android's settings or uninstall the app. Anything saved, shared or synced outside the app stays there until it is removed there.
+<!-- /shared-about legal section -->
